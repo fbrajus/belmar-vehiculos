@@ -1,0 +1,17 @@
+{
+  "name": "belmar-vehiculos",
+  "version": "1.0.0",
+  "description": "VehiAlert - Sistema de control de vencimientos de flota vehicular",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}
